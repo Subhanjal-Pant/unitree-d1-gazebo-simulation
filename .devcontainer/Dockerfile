@@ -37,6 +37,12 @@ RUN if ! id -u $USER_UID >/dev/null 2>&1; then \
         ros-humble-joint-trajectory-controller \
         ros-humble-topic-tools \
         python3-argcomplete \
+        ros-humble-robot-localization \
+        ros-humble-velodyne \
+        ros-humble-velodyne-gazebo-plugins \
+        ros-humble-velodyne-description \
+        ros-humble-teleop-twist-keyboard \
+        python3-rosdep \
         python3-venv \
         python3-pip \
         ros-humble-rmw-cyclonedds-cpp \
