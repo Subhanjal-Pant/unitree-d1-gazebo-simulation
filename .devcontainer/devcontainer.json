@@ -14,4 +14,4 @@
   ],
   "remoteUser": "vscode",
   "postCreateCommand": "bash -c 'source /opt/ros/humble/setup.bash && colcon build --symlink-install'"
-}
+} 

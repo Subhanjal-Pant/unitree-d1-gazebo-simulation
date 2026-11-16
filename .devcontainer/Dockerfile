@@ -43,6 +43,8 @@ RUN if ! id -u $USER_UID >/dev/null 2>&1; then \
         ros-humble-velodyne-description \
         ros-humble-teleop-twist-keyboard \
         python3-rosdep \
+        ros-humble-nav2-bringup \
+        ros-humble-ecl-threads \
         python3-venv \
         python3-pip \
         ros-humble-rmw-cyclonedds-cpp \
