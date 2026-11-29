@@ -11,3 +11,4 @@ src/scout/
 *.bak
 *.before_camera
 __pycache__/
+__pycache__/
