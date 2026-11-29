@@ -10,3 +10,4 @@ champ_ws/
 src/scout/
 *.bak
 *.before_camera
+__pycache__/
