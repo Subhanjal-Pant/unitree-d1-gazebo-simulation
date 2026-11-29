@@ -6,3 +6,7 @@ log/
 imp.txt
 temp/
 champ_ws/
+# Scout model: downloaded by src/f2c_scout_planner/tools/setup_scout_model.sh
+src/scout/
+*.bak
+*.before_camera

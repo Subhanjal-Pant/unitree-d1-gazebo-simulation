@@ -46,8 +46,18 @@ RUN if ! id -u $USER_UID >/dev/null 2>&1; then \
         ros-humble-nav2-bringup \
         ros-humble-ecl-threads \
         python3-venv \
+            ros-humble-robot-localization \
+        ros-humble-velodyne \
+        ros-humble-velodyne-gazebo-plugins \
+        ros-humble-velodyne-description \
+        ros-humble-teleop-twist-keyboard \
+        ros-humble-nav2-bringup \
+        ros-humble-ecl-threads \
         python3-pip \
         ros-humble-rmw-cyclonedds-cpp \
+        ros-humble-fields2cover \
+        ros-humble-navigation2 \
+        ros-humble-nav2-mppi-controller \
     && echo "$USERNAME ALL=(root) NOPASSWD:ALL" > /etc/sudoers.d/$USERNAME \
     && chmod 0440 /etc/sudoers.d/$USERNAME \
     && rm -rf /var/lib/apt/lists/*
