@@ -24,14 +24,6 @@ source install/setup.bash
 ros2 launch f2c_scout_planner sim.launch.py controller:=mppi op_width:=1.2
 ```
 
-Useful options: `field_length:=15.0 field_width:=8.0`, `route_type:=boustrophedon`,
-`controller:=rpp` (Nav2 Regulated Pure Pursuit) or `controller:=pure_pursuit` (own
-controller), `crop_collision:=true` (solid plants), `follow:=false` (plan only).
-Write numbers with a decimal point (`15.0`).
-
-The terminal prints the deviation from the planned path every 10 s
-(`[mppi] ... straight: mean ... cm, max ... cm | turn: mean ... cm, max ... cm`).
-
 Camera topics: `/scout_mini/side_camera/image_raw`, `/scout_mini/side_camera/depth/image_raw`,
 `/scout_mini/side_camera/points`.
 
@@ -52,10 +44,9 @@ Camera topics: `/scout_mini/side_camera/image_raw`, `/scout_mini/side_camera/dep
 
 - Simulation only. Odometry is Gazebo ground truth (no wheel encoder / IMU / GPS fusion).
 - The field is a synthetic rectangle; plants are visual only; no obstacles.
-- Nav2's obstacle layer is disabled (the LiDAR marked the ground as an obstacle when the robot pitched).
-- Scout model friction, torque and acceleration were changed so the skid-steer robot can turn;
-  these values are not validated against the real robot.
-- Nav2 controllers use mostly default parameters.
+- Nav2's obstacle layer is disabled.
+- Scout model friction, torque and acceleration were changed so the skid-steer robot can turn.
+- Nav2 controllers use default parameters.
 
 ## Credits
 
