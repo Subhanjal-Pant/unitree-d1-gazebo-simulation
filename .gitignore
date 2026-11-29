@@ -12,3 +12,7 @@ src/scout/
 *.before_camera
 __pycache__/
 __pycache__/
+
+# Go2/CHAMP: downloaded by tools/setup_go2.sh (not ours to publish)
+src/unitree-go2-ros2/
+old_packages/
